@@ -18,53 +18,57 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
         She looks into your azure-blue eyes.
         ```
 
-* [**p**]
-    * `lines` positional attribute.
-    * Positions the entry relative to the length of `lines` in context.
-    * Default position becomes `lines.length` with the optional value assignment pushing it further back.
-        * e.g `keys` `.#[p=3]` and `entry` `[Author's Note: You are the danger.]` functions the same as `authorsNote`.
-            
-            ```
-            [Author's Note: You are the danger.]
-            You walk to the mall to get yourself some milk.
-            At the mall you notice that the store is closed.
-            Unprepared for the outlandish rage boiling within you, the manager is unaware of the barrage of complaints you're about to unleash.
-            ```
+### [**p**] Positional
 
-* [**m**]
-    * `memoryLines` positional attribute.
-    * Positions the entry relative to the length of `memoryLines` in context.
-    * Default position becomes `memoryLines.length` with the optional value assignment pushing it further back.
-        * e.g `keys` `(you).*(die|perish)#[m]` and `entry` `Death has promised to welcome your presence when the time comes.`
+* `lines` positional attribute.
+* Positions the entry relative to the length of `lines` in context.
+* Default position becomes `lines.length` with the optional value assignment pushing it further back.
+    * e.g `keys` `.#[p=3]` and `entry` `[Author's Note: You are the danger.]` functions the same as `authorsNote`.
+        
+        ```
+        [Author's Note: You are the danger.]
+        You walk to the mall to get yourself some milk.
+        At the mall you notice that the store is closed.
+        Unprepared for the outlandish rage boiling within you, the manager is unaware of the barrage of complaints you're about to unleash.
+        ```
 
-            ```
-            [... Remember]
-            Death has promised to welcome your presence when the time comes.
-            [... Story]
-            In your final moments, you perish.
-            ```
+### [**m**] Memory Positional
 
-* [**t**]
-    * Trailing and relative positional attribute.
-    * Trails and positions the entry relative to the last qualifying RegEx in context.
-    * Default position becomes the line above the qualifier with the optional value pushing it further back.
-        * e.g `keys` `(you).*(cast|summon|conjure).*(fire-?(ball|vortex|tornado))#[t]` and `entry` `> You masterfully incinerate the enemies.`
-            
-            ```
-            > You masterfully incinerate the enemies.
-            In the midst of battle, you summon a fire-tornado
-            ```
+* `memoryLines` positional attribute.
+* Positions the entry relative to the length of `memoryLines` in context.
+* Default position becomes `memoryLines.length` with the optional value assignment pushing it further back.
+    * e.g `keys` `(you).*(die|perish)#[m]` and `entry` `Death has promised to welcome your presence when the time comes.`
 
-* [**r**]
-    * Random selection attribute.
-    * Randomly selects between contesting entries that share the same conditions.
-        * e.g
-            ```
-            KEYS                        | ENTRY
-            (you).*(punch|hit|jab)#[rt] | > You fail miserably.
-            (you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
-            (you).*(punch|hit|jab)#[rd] | pitifully
+        ```
+        [... Remember]
+        Death has promised to welcome your presence when the time comes.
+        [... Story]
+        In your final moments, you perish.
+        ```
 
-            (you).*(shoot|fire)#[rt]    | > You effortlessly hit your target with your superior fire-arm skills.
-            ```
-        * In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
+### [**t**] Trailing Positional
+
+* Trailing and relative positional attribute.
+* Trails and positions the entry relative to the last qualifying RegEx in context.
+* Default position becomes the line above the qualifier with the optional value pushing it further back.
+    * e.g `keys` `(you).*(cast|summon|conjure).*(fire-?(ball|vortex|tornado))#[t]` and `entry` `> You masterfully incinerate the enemies.`
+        
+        ```
+        > You masterfully incinerate the enemies.
+        In the midst of battle, you summon a fire-tornado
+        ```
+
+### [**r**] Random Selector
+
+* Random selection attribute.
+* Randomly selects between contesting entries that share the same conditions.
+    * e.g
+        ```
+        KEYS                        | ENTRY
+        (you).*(punch|hit|jab)#[rt] | > You fail miserably.
+        (you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
+        (you).*(punch|hit|jab)#[rd] | pitifully
+
+        (you).*(shoot|fire)#[rt]    | > You effortlessly hit your target with your superior fire-arm skills.
+        ```
+    * In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
