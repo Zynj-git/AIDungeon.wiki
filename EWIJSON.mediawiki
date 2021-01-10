@@ -1,5 +1,0 @@
-'''EWIJSON''' stands for 'Extended World Information w/ JavaScript Object Notation' and aims to facilitate fine-tuned manipulation of the context in AI Dungeon.
-<br>
-There are two separate, but supplementary, methods of utilizing EWIJSON: 
-# Via the usage of in-line [[Attributes|attributes]] on the World Entries' keys field.
-# The creation of [[Objects]] that are represented as '[[Objects#JSON-line|JSON-lines]]'.
