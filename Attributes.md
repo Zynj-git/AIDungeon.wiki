@@ -51,3 +51,17 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
             > You masterfully incinerate the enemies.
             In the midst of battle, you summon a fire-tornado
             ```
+
+* [**r**]
+    * Random selection attribute.
+    * Randomly selects between contesting entries that share the same conditions.
+        * e.g
+            ```
+            KEYS                        | ENTRY
+            (you).*(punch|hit|jab)#[rt] | > You fail misserably.
+            (you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
+            (you).*(punch|hit|jab)#[rd] | pitifully
+
+            (you).*(shoot|fire)#[rt] | > You effortlessly hit your target with your superior fire-arm skills.
+            ```
+        * In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
