@@ -24,7 +24,7 @@ All commands are executed via the input field in either of the [input types](htt
     * `/hide <root>.<path>`
 
 * `/from`
-    * `/from` allows the assignment of an Object from a [[Objects#JSON-line|JSON-line]].
+    * `/from` allows the assignment of an Object from a [[JSON-line|Objects#JSON-line]].
     * `/from <root> <Object>`
     * `/from john [{"abilities": {"magic": {"alteration": "Transmutation, Etherealness"}}, "traits": "Wizard, Sage, Alchemist"}]`
 * `/filter`
