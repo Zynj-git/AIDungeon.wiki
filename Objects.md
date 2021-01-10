@@ -27,7 +27,7 @@ There are four methods of Object creation to facilitate various workflows.
 
 4. Via external editors and spreadsheets.
     1. Create a Spreadsheet with four horizontal fields/columns named `keys`, `entry`, `isNotHidden`, and `id`.
-    2. Fill in the rows of the columns in the expected format.
+    2. Fill in the rows of the columns in the [expected format](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries).
     3. Export as a `.cvs` file then use a `.cvs` to `.JSON` converter.
     4. Import the `.JSON` file to AI Dungeon via the World Information interface.
 
