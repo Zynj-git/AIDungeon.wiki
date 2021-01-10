@@ -4,7 +4,7 @@
         * **[d]** [[Descriptor|Attributes#d-descriptor]]
         * **[p]** [[Positional|Attributes#p-positional]]
         * **[m]** [[Memory Positional|Attributes#m-memory-positional]]
-        * **[t]** [[Trailing Positional|Attributes#m-trailing-positional]]
+        * **[t]** [[Trailing Positional|Attributes#t-trailing-positional]]
         * **[r]** [[Random Selector|Attributes#r-random-selector]]
 * [[Objects]]
     * [[Basic Object Creation|Objects#Basic Object Creation]]
