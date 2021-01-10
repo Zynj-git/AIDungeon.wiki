@@ -29,7 +29,11 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * `lines` positional attribute.
 * Positions the entry relative to the length of `lines` in context.
 * Default position becomes `lines.length` with the optional value assignment pushing it further back.
-    * e.g `keys` `.#[p=3]` and `entry` `[Author's Note: You are the danger.]` functions the same as `authorsNote`.
+    
+    **Examples**
+    * `keys` `.#[p=3]` [RegEx](https://regex101.com/r/TE54Qw/1)
+    * `entry` `[Author's Note: You are the danger.]` 
+        * Functions the same as `authorsNote`.
         
         ```
         [Author's Note: You are the danger.]
@@ -37,13 +41,16 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
         At the mall you notice that the store is closed.
         Unprepared for the outlandish rage boiling within you, the manager is unaware of the barrage of complaints you're about to unleash.
         ```
-
+***
 ### [**m**] Memory Positional
 
 * `memoryLines` positional attribute.
 * Positions the entry relative to the length of `memoryLines` in context.
 * Default position becomes `memoryLines.length` with the optional value assignment pushing it further back.
-    * e.g `keys` `(you).*(die|perish)#[m]` and `entry` `Death has promised to welcome your presence when the time comes.`
+    
+    **Examples** 
+    * `keys` `(you).*(die|perish)#[m]` [RegEx](https://regex101.com/r/jONUYf/2)
+    * `entry` `Death has promised to welcome your presence when the time comes.`
 
         ```
         [... Remember]
@@ -57,24 +64,29 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Trailing and relative positional attribute.
 * Trails and positions the entry relative to the last qualifying RegEx in context.
 * Default position becomes the line above the qualifier with the optional value pushing it further back.
-    * e.g `keys` `(you).*(cast|summon|conjure).*(fire-?(ball|vortex|tornado))#[t]` and `entry` `> You masterfully incinerate the enemies.`
+
+    **Examples**
+    * `keys` `(you).*(cast|summon|conjure).*(fire-?(ball|vortex|tornado))#[t]` [RegEx](https://regex101.com/r/Yqp4eN/1/r/)
+    * `entry` `> You masterfully incinerate the enemies.`
         
         ```
         > You masterfully incinerate the enemies.
         In the midst of battle, you summon a fire-tornado
         ```
-
+***
 ### [**r**] Random Selector
 
 * Random selection attribute.
 * Randomly selects between contesting entries that share the same conditions.
-    * e.g
-        ```
-        KEYS                        | ENTRY
-        (you).*(punch|hit|jab)#[rt] | > You fail miserably.
-        (you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
-        (you).*(punch|hit|jab)#[rd] | pitifully
+    
+    **Examples**
+    ```
+    KEYS                        | ENTRY
+    (you).*(punch|hit|jab)#[rt] | > You fail miserably.
+    (you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
+    (you).*(punch|hit|jab)#[rd] | pitifully
 
-        (you).*(shoot|fire)#[rt]    | > You effortlessly hit your target with your superior fire-arm skills.
-        ```
+    (you).*(shoot|fire)#[rt]    | > You effortlessly hit your target with your superior fire-arm skills.
+    ```
     * In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
+***
