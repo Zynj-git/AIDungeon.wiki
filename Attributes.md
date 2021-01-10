@@ -1,0 +1,53 @@
+# Attributes
+Attributes are positioned in bracket-encapsulation after a `#` in the `keys` field of an entry in the World Information interface.
+* All of the attributes can be utilized in combination with each other.
+* Some attributes can accept a value assignment via `=` to further configure the behavior.
+    * Examples: `[d=1]`, `[rt=5]`, `[am=3p=3rt]`
+## List of Attributes
+* [**d**]
+    * Descriptor attribute.
+    * Supplements the entry to the matching word of the last RegEx to form precise descriptors.
+    * Default insertion becomes the `lastIndexOf` of `match` with the optional value assignment inserting it after `match`.
+        * e.g `keys` `(your)(?!.*(his|her).*(eyes?))#[d]` and `entry` `azure-blue` will turn mentions of `Your eyes` into `Your azure-blue eyes`.
+
+            ```
+            You look into her eyes.
+            She looks into your azure-blue eyes.
+            ```
+
+* [**p**]
+    * `lines` positional attribute.
+    * Positions the entry relative to the length of `lines` in context.
+    * Default position becomes `lines.length` with the optional value assignment pushing it further back.
+        * e.g `keys` `.#[p=3]` and `entry` `[Author's Note: You are the danger.]` functions the same as `authorsNote`.
+            
+            ```
+            [Author's Note: You are the danger.]
+            You walk to the mall to get yourself some milk.
+            At the mall you notice that the store is closed.
+            Unprepared for the outlandish rage boiling within you, the manager is not prepared for the barrage of complaints you're about to unleash.
+            ```
+
+* [**m**]
+    * `memoryLines` positional attribute.
+    * Positions the entry relative to the length of `memoryLines` in context.
+    * Default position becomes `memoryLines.length` with the optional value assignment pushing it further back.
+        * e.g `keys` `(you).*(die|perish)#[m]` and `entry` `Death has promised to welcome your presence when the time comes.`
+
+            ```
+            [... Remember]
+            Death has promised to welcome your presence when the time comes.
+            [... Story]
+            In your final moments, you perish.
+            ```
+
+* [**t**]
+    * Trailing and relative positional attribute.
+    * Trails and positions the entry relative to the last qualifying RegEx in context.
+    * Default position becomes the line above the qualifier with the optional value pushing it further back.
+        * e.g `keys` `(you).*(cast|summon|conjure).*(fire-?(ball|vortex|tornado))#[t]` and `entry` `> You masterfully incinerate the enemies.`
+            
+            ```
+            > You masterfully incinerate the enemies.
+            In the midst of battle, you summon a fire-tornado
+            ```
