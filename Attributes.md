@@ -3,6 +3,8 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * All of the attributes can be utilized in combination with each other.
 * Keyword conditions are handled via [RegEx](https://en.wikipedia.org/wiki/Regular_expression).
     * Familiarity is recommended, but not strictly necessary.
+    * Treat `|` as an `OR` statement and `,` as a `AND` statement.
+        * You can escape `,` with `\` to prevent the creation of an `AND` condition.
 * Some attributes can accept a value assignment via `=` to further configure the behavior.
     * Examples: `[d=1]`, `[rt=5]`, `[am=3p=3rt]`
 ## List of Attributes
