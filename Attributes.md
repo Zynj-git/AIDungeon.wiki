@@ -58,7 +58,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
         [... Story]
         In your final moments, you perish.
         ```
-
+***
 ### [**t**] Trailing Positional
 
 * Trailing and relative positional attribute.
