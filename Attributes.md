@@ -60,7 +60,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
         * e.g
             ```
             KEYS                        | ENTRY
-            (you).*(punch|hit|jab)#[rt] | > You fail misserably.
+            (you).*(punch|hit|jab)#[rt] | > You fail miserably.
             (you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
             (you).*(punch|hit|jab)#[rd] | pitifully
 
