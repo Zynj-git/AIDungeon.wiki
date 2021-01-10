@@ -5,7 +5,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
     * Familiarity is recommended, but not strictly necessary.
     * Treat `|` as an `OR` statement and `,` as an `AND` statement.
         * You can escape `,` with `\` (`\,`) to prevent the creation of an `AND` condition.
-* Some attributes can accept a value assignment via `=` to further configure the behavior.
+* Some attributes accept a value assignment via `=` to further configure the behavior.
     * Examples: `[d=1]`, `[rt=5]`, `[am=3p=3rt]`
 ## List of Attributes
 ### [**d**] Descriptor
