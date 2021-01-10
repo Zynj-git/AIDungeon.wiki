@@ -3,7 +3,7 @@ Objects are constructed from [entries](https://wiki.aidiscord.cc/wiki/Scripting#
 The final element in the dot-separated path has its property within the Object assigned the value of the entry's `entry` field.
 * The presence of `#` in the `keys` field omits the entry for Object creation and instead tests it for [[Attributes]].
 
-## Basics of Object creation.
+## Basic Object Creation
 There are four methods of Object creation to facilitate various workflows.
 1. Via the [World Information](https://wiki.aidiscord.cc/wiki/World_Info) interface.
     ```
