@@ -6,7 +6,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Some attributes can accept a value assignment via `=` to further configure the behavior.
     * Examples: `[d=1]`, `[rt=5]`, `[am=3p=3rt]`
 ## List of Attributes
-### [**d**] - Descriptor
+### [**d**] Descriptor
     * Descriptor attribute.
     * Supplements the entry to the matching word of the last RegEx to form precise descriptors.
     * Default insertion becomes the `lastIndexOf` of `match` with the optional value assignment inserting it after `match`.
