@@ -1,6 +1,11 @@
 **[[EWIJSON]]**
 * [[Attributes]]
     * [[List of Attributes|Attributes#List of Attributes]]
+        * **[d]** [[Descriptor|Attributes#d-descriptor]]
+        * **[p]** [[Positional|Attributes#p-positional]]
+        * **[m]** [[Memory Positional|Attributes#m-memory-positional]]
+        * **[t]** [[Trailing Positional|Attributes#m-trailing-positional]]
+        * **[r]** [[Random Selector|Attributes#r-random-selector]]
 * [[Objects]]
     * [[Basic Object Creation|Objects#Basic Object Creation]]
     * [[JSON-line|Objects#JSON-line]]
