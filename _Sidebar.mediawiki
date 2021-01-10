@@ -1,2 +1,4 @@
 '''[[EWISJON]]'''
 * [[Attributes]]
+* [[Objects]]
+** [[Objects#JSON-line|JSON-line]]
