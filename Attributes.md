@@ -1,7 +1,7 @@
 # Attributes
 Attributes are positioned in bracket-encapsulation after a `#` in the `keys` field of an entry in the World Information interface.
 * All of the attributes can be utilized in combination with each other.
-* Keyword conditions are handled via [RegEx](https://en.wikipedia.org/wiki/Regular_expression).
+* Keyword conditions are handled via [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression).
     * Familiarity is recommended, but not strictly necessary.
     * Treat `|` as an `OR` statement and `,` as an `AND` statement.
         * You can escape `,` with `\` (`\,`) to prevent the creation of an `AND` condition.
@@ -13,13 +13,17 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Descriptor attribute.
 * Supplements the entry to the matching word of the last RegEx to form precise descriptors.
 * Default insertion becomes the `lastIndexOf` of `match` with the optional value assignment inserting it after `match`.
-    * e.g `keys` `(your)(?!.*(his|her).*(eyes?))#[d]` and `entry` `azure-blue` will turn mentions of `Your eyes` into `Your azure-blue eyes`.
+
+    **Examples**
+    * `keys` `(your)(?!.*(his|her)).*(eyes?|iris)#[d]` [RegEx](https://regex101.com/r/FAXQsj/2)
+    
+    * `entry` `azure-blue`
 
         ```
         You look into her eyes.
         She looks into your azure-blue eyes.
         ```
-
+***
 ### [**p**] Positional
 
 * `lines` positional attribute.
