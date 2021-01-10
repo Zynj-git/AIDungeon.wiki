@@ -1,6 +1,8 @@
 # Attributes
 Attributes are positioned in bracket-encapsulation after a `#` in the `keys` field of an entry in the World Information interface.
 * All of the attributes can be utilized in combination with each other.
+* Keyword conditions are handled via [RegEx](https://en.wikipedia.org/wiki/Regular_expression).
+    * Familiarity is recommended, but not strictly necessary.
 * Some attributes can accept a value assignment via `=` to further configure the behavior.
     * Examples: `[d=1]`, `[rt=5]`, `[am=3p=3rt]`
 ## List of Attributes
