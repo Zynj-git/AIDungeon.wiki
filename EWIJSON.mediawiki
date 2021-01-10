@@ -2,4 +2,4 @@
 <br>
 There are two separate, but supplementary, methods of utilizing EWIJSON: 
 # Via the usage of in-line [[Attributes|attributes]] on the World Entries' keys field.
-# The creation of [[Objects|Objects]] that are represented as '[[JSON#json-line|JSON-lines]]'.
+# The creation of [[Objects]] that are represented as '[[Objects#JSON-line|JSON-lines]]'.
