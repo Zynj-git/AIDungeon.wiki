@@ -34,3 +34,4 @@ All commands are executed via the input field in either of the [input types](htt
 * `/cross`
     * `/cross` toggles the cross-referencing of normal and [[attribute|Attributes]] assigned entries from the inserted [[JSON-lines|Objects#JSON-line]]
 * `/whitelist`
+    * `/whitelist` toggles the whitelisting of the supplied argument to the internal `_whitelist.` Object.
