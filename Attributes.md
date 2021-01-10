@@ -64,6 +64,6 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
             (you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
             (you).*(punch|hit|jab)#[rd] | pitifully
 
-            (you).*(shoot|fire)#[rt] | > You effortlessly hit your target with your superior fire-arm skills.
+            (you).*(shoot|fire)#[rt]    | > You effortlessly hit your target with your superior fire-arm skills.
             ```
         * In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
