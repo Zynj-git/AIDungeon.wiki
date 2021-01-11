@@ -16,7 +16,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Supplements the entry to the matching word of the last RegEx to form precise descriptors.
 * Default insertion becomes the `lastIndexOf` of `match` with the optional value assignment inserting it after `match`.
 
-<details><summary>Examples</summary>
+<details><summary>Click for Examples</summary>
 
 * `keys` `(your)(?!.*(his|her)).*(eyes?|iris)#[d]` [RegEx](https://regex101.com/r/FAXQsj/2)
 * `entry` `azure-blue`
@@ -34,7 +34,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Positions the entry relative to the length of `lines` in context.
 * Default position becomes `lines.length` with the optional value assignment pushing it further back.
 
-<details><summary>Examples</summary>
+<details><summary>Click for Examples</summary>
 
 * `keys` `.#[p=3]` [RegEx](https://regex101.com/r/TE54Qw/1)
 * `entry` `[Author's Note: You are the danger.]` 
@@ -55,7 +55,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Positions the entry relative to the length of `memoryLines` in context.
 * Default position becomes `memoryLines.length` with the optional value assignment pushing it further back.
     
-<details><summary>Examples</summary>
+<details><summary>Click for Examples</summary>
 
 * `keys` `(you).*(die|perish)#[m]` [RegEx](https://regex101.com/r/jONUYf/2)
 * `entry` `Death has promised to welcome your presence when the time comes.`
@@ -75,7 +75,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Trails and positions the entry relative to the last qualifying RegEx in context.
 * Default position becomes the line above the qualifier with the optional value pushing it further back.
 
-<details><summary>Examples</summary>
+<details><summary>Click for Examples</summary>
 
 * `keys` `(you).*(cast|summon|conjure).*(fire-?(ball|vortex|tornado))#[t]` [RegEx](https://regex101.com/r/Yqp4eN/1/r/)
 * `entry` `> You masterfully incinerate the enemies.`
@@ -92,7 +92,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Random selection attribute.
 * Randomly selects between contesting entries that share the same conditions.
     
-<details><summary>Examples</summary>
+<details><summary>Click for Examples</summary>
 
 ```
 KEYS                        | ENTRY
