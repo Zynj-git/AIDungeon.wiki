@@ -1,6 +1,6 @@
 ## [[EWIJSON]]
 ### [[Attributes]]
-* **[[List of Attributes|Attributes#List of Attributes]]**
+* **[[List of Attributes|Attributes#list-of-attributes]]**
     * **[d]** [[Descriptor|Attributes#d-descriptor]]
     * **[p]** [[Positional|Attributes#p-positional]]
     * **[m]** [[Memory Positional|Attributes#m-memory-positional]]
@@ -9,7 +9,7 @@
 
 ***
 ### [[Objects]]
-* **[[Basic Object Creation|Objects#Basic Object Creation]]**
+* **[[Basic Object Creation|Objects#basic-object-creation]]**
 * **[[JSON-line|Objects#JSON-line]]**
 
 ***
