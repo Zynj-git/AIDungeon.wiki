@@ -39,7 +39,7 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
         [Author's Note: You are the danger.]
         You walk to the mall to get yourself some milk.
         At the mall you notice that the store is closed.
-        Unprepared for the outlandish rage boiling within you, the manager is unaware of the barrage of complaints you're about to unleash.
+        Unaware of the outlandish rage boiling within you, the manager is unprepared for the barrage of complaints you're about to unleash.
         ```
 ***
 ### [**m**] Memory Positional
