@@ -1,12 +1,26 @@
-**[[EWIJSON]]**
-* [[Attributes]]
-    * [[List of Attributes|Attributes#List of Attributes]]
-        * **[d]** [[Descriptor|Attributes#d-descriptor]]
-        * **[p]** [[Positional|Attributes#p-positional]]
-        * **[m]** [[Memory Positional|Attributes#m-memory-positional]]
-        * **[t]** [[Trailing Positional|Attributes#t-trailing-positional]]
-        * **[r]** [[Random Selector|Attributes#r-random-selector]]
-* [[Objects]]
-    * [[Basic Object Creation|Objects#Basic Object Creation]]
-    * [[JSON-line|Objects#JSON-line]]
-* [[Commands]]
+## [[EWIJSON]]
+### [[Attributes]]
+* **[[List of Attributes|Attributes#List of Attributes]]**
+    * **[d]** [[Descriptor|Attributes#d-descriptor]]
+    * **[p]** [[Positional|Attributes#p-positional]]
+    * **[m]** [[Memory Positional|Attributes#m-memory-positional]]
+    * **[t]** [[Trailing Positional|Attributes#t-trailing-positional]]
+    * **[r]** [[Random Selector|Attributes#r-random-selector]]
+
+***
+### [[Objects]]
+* **[[Basic Object Creation|Objects#Basic Object Creation]]**
+* **[[JSON-line|Objects#JSON-line]]**
+
+***
+### [[Commands]]
+* **[[List of Commands|Commands#list-of-commands]]**
+    * [[/set|Commands#set]]
+    * [[/get|Commands#get]]
+    * [[/show|Commands#show]]
+    * [[/hide|Commands#hide]]
+    * [[/from|Commands#from]]
+    * [[/filter|Commands#filter]]
+    * [[/parity|Commands#parity]]
+    * [[/cross|Commands#cross]]
+    * [[/whitelist|Commands#whitelist]]
