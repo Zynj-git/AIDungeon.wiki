@@ -4,8 +4,8 @@ Conditions are handled via [Regular Expressions](https://en.wikipedia.org/wiki/R
 
 | symbol 	| logical operator 	| use case                                                                                               	| RegEx                                     	|
 |--------	|------------------	|--------------------------------------------------------------------------------------------------------	|-------------------------------------------	|
-| `,`    	| `AND`            	| Create conditions that active if `EVERY`/`AND`/`ALL` of the `,` separated **expressions** match.       	|                                           	|
-| `\|`   	| `OR`             	| Create conditions that active if `EITHER`/`OR`/`ANY` of the `\|` separated phrases or sub-expressions. 	| [RegEx](https://regex101.com/r/augvyZ/1/) 	|
+| `,`    	| `AND`            	| Create conditions that activate if `EVERY`/`AND`/`ALL` of the `,` separated **expressions** match.       	|                                           	|
+| `\|`   	| `OR`             	| Create conditions that activate if `EITHER`/`OR`/`ANY` of the `\|` separated phrases or sub-expressions. 	| [RegEx](https://regex101.com/r/augvyZ/1/) 	|
 
 * **Notice!** Comma (`,`) is a custom implementation that can be escaped with `\` (`\,`) to prevent the creation of an `AND` condition.
 </details>
