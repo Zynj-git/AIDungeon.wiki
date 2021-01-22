@@ -2,17 +2,6 @@
 Attributes control what functionalities are applied when processing the contents of the entry.<br>
 Attributes are positioned within bracket-encapsulation after a hash symbol in the `keys` field of entries.<br>
 Attributes become executed if the preceding condition(s) of its line qualify.
-* Conditions are handled via [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression) and refers to the expression(s) preceding the hash of attributes.
-    <details><summary>Basics and Important Information</summary>
-    <br>
-
-    | symbol 	| logical operator 	| use case                                                                                               	| RegEx                                     	|
-    |--------	|------------------	|--------------------------------------------------------------------------------------------------------	|-------------------------------------------	|
-    | `,`    	| `AND`            	| Create conditions that active if `EVERY`/`AND`/`ALL` of the `,` separated **expressions** match.       	|                                           	|
-    | `\|`   	| `OR`             	| Create conditions that active if `EITHER`/`OR`/`ANY` of the `\|` separated phrases or sub-expressions. 	| [RegEx](https://regex101.com/r/augvyZ/1/) 	|
-
-    * **Notice!** Comma (`,`) is a custom implementation that can be escaped with `\` (`\,`) to prevent the creation of an `AND` condition.
-</details>
 
 <details><summary>Notes</summary>
 <br>
