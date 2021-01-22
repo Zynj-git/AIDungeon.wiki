@@ -1,39 +1,75 @@
 # Objects
-Objects are constructed from [entries](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries) that have a dot-separated `keys` field.<br>
-The final element in the dot-separated path has its property within the Object assigned the value of the entry's `entry` field.
-* The presence of `#` in the `keys` field omits the entry for Object creation and instead tests it for [[Attributes]].
-* Entries consumed for Object creation are removed from `worldEntries`.
+Objects are constructed and managed from [entries](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries).<br>
+Objects provide a flexible and dynamic framework for displaying information to the AI on-demand and by fine-tuned conditions.<br>
+Objects consist of three core components:
+*   **\<root\>** - is the identifier and access point of the Object.
+    * `<root>` *can* be arbitrarily named as the script is agnostic to its existence.
+    * e.g `john` in `john.character` is the `<root>` of the Object.
+*   **\<paths\>** - is any of the child Object(s) in the paths of `<root>`.
+    *   e.g `character` in `john.character` is a path of `john`.
+    *   `<paths>` holds the values to present when qualified.
+        * e.g `John` within `john.character` is the value of the path.
+    *   `<paths>` are displayed to the AI simultaneously as its values.
+        * Label your `<paths>` with an identifier to the value it holds.
+        * e.g `john.character` hints that it contains a character, `John`
+*   **_synonyms** - is an internal path that holds the conditions the Object should adhere to.
+    * By default, `<root>` becomes the `<root>._synonyms` with an automatic application of the `#[t]` [[attribute|Attributes#t-trailing-positional]].
+        * An example is `john._synonyms` defaulting to `john#[t]`
+    * `<root>._synonyms` *can* hold individual conditions per line-break and run separate functions on demand.
+        * The lowest positioned line is the one executed if qualified.
+    
 
 ## Basic Object Creation
-There are four methods of Object creation to facilitate various workflows.
-1. Via the [World Information](https://wiki.aidiscord.cc/wiki/World_Info) interface.
-    ```
-    KEYS                             | ENTRY
-    john.abilities.magic.alteration  | "Transmutation, Etherealness"
-    john.traits                      | "Wizard, Sage, Alchemist"
+There are three methods of Object creation to facilitate various workflows.
 
-    david.abilities.magic.alteration | "Corruption, Corrosive, Flimsy"
-    david.abilities.melee.fencing    | "Proficient, Agile, Show-off"
-    ```
-    * If you intend to solely utilize the World Information interface, enable the parity mode with `/parity`
+### World Information Interface
 
-2. Via the `/set` command.
-    * `/set` is used to quickly assign a value to the specific property.
-    * `/set john.abilities.magic.alteration Transmutation, Etherealness`
+* Manipulation of Objects via the [World Information](https://wiki.aidiscord.cc/wiki/World_Info) interface.
+* Dot-separated `keys` assign the `entry`'s content to the Object.
+* **!** prefixed `keys` is an alternate method that parses the `entry`'s content into dot-separated entries.
+    
+    <details><summary>Click for Examples</summary><br>
+    
+    * <details><summary>Dot-separated</summary><br>
+        
+        | keys           	| entry                   	|
+        |----------------	|-------------------------	|
+        | john.character 	| John                    	|
+        | john.traits    	| Wizard, Sage, Alchemist 	|
+        | john.type      	| Legendary Mage          	|
+        | john.outfit    	| Withered Robe           	|
+        | john.status    	| Stunned                 	|
+        | john.effects   	| Radiant Light           	|
 
-3. Via the `/from` command.
-    * `/from` allows the assignment of an Object from a [[JSON- line]].
-    * `/from john [{"abilities": {"magic": {"alteration": "Transmutation, Etherealness"}}, "traits": "Wizard, Sage, Alchemist"}]`
+        ```js
+        [{"character": "John", "traits": "Wizard, Sage, Alchemist", "type": "Legendary Mage", "outfit": "Withered Robe", "status": "Stunned", "effects": "Radiant Light"}]
+        ```
+        </details>
+    
+    * <details><summary>! Prefixed</summary><br>
+        
+        | keys  	| entry                                                                                                                                                              	|
+        |-------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+        | !john 	| [{"character": "John", "traits": "Wizard, Sage, Alchemist", "type": "Legendary Mage", "outfit": "Withered Robe", "status": "Stunned", "effects": "Radiant Light"}] 	|
 
-4. Via external editors and spreadsheets.
-    1. Create a Spreadsheet with four horizontal fields/columns named `keys`, `entry`, `isNotHidden`, and `id`.
-    2. Fill in the rows of the columns in the [expected format](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries).
-    3. Export as a `.cvs` file then use a `.cvs` to `.JSON` converter.
-    4. Import the `.JSON` file to AI Dungeon via the World Information interface.
+        ```js
+        [{"character": "John", "traits": "Wizard, Sage, Alchemist", "type": "Legendary Mage", "outfit": "Withered Robe", "status": "Stunned", "effects": "Radiant Light"}]
+        ```
+    </details>
 
-In all of the preceding examples, it results in the assignment and creation of the Objects and values within the path.<br>
-It creates and accesses all of the paths in the individual Object(s), `john` and `david`, until it reaches its final destination.<br>
-```js
-dataStorage["john"] = {"abilities": {"magic": {"alteration": "Transmutation, Etherealness"}}, "traits": "Wizard, Sage, Alchemist"}
-dataStorage["david"] = {"abilities": {"magic": {"alteration": "Corruption, Corrosive, Flimsy"}, "melee": {"fencing": "Proficient, Agile, Show-off"}}}
-```
+***
+
+### Input Commands
+
+* Manipulation of Objects via the input field.
+* See the [[list of commands|Commands]].
+    * [[/set|Commands#set]] mimics the behavior of dot-separated paths.
+    * [[/from|Commands#from]] mimics the behavior of `!` prefixed entries.
+
+***
+
+### External Editors and Importing
+
+* As Objects are handled via `worldEntries`, importing `.JSON` files into AI Dungeon is an option.
+* Create and fill in the [mandatory](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries) `keys`, `entry`, and optional `isNotHidden` and `id` fields.
+* Use the formats described in [[World Information Interface|Objects#world-information-interface]] for the file's `keys` and `entry` fields.
