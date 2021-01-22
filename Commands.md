@@ -28,10 +28,11 @@ All commands are executed via the input field in either of the [input types](htt
 * Deletes the entire Object supplied.
     
     **Usage**
-    * `/delete` does not support Object pathing.
+    * `/delete <root>.<path>`
     
     **Examples**
     * `/delete john`
+    * `/delete john.traits.positive`
 
 ***
 ### `/show`
