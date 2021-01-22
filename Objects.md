@@ -1,6 +1,6 @@
 # Objects
 Objects are constructed and managed from [entries](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries).<br>
-Objects provide a flexible and dynamic framework for displaying information to the AI on-demand and by fine-tuned conditions.<br>
+Objects provide a flexible and dynamic framework for displaying information to the AI on-demand and by fine-tuned [[condition(s)|Conditions]].<br>
 Objects consist of three core components:<br>
 <details><summary>Info Dump</summary>
     
@@ -16,7 +16,7 @@ Objects consist of three core components:<br>
         * Label your `<paths>` with an identifier to the value it holds.
         * e.g `john.character` hints that it contains a character, `John`
 
-*   **_synonyms** - is an internal path that holds the conditions the Object should adhere to.
+*   **_synonyms** - is an internal path that holds the [[condition(s)|Conditions]] the Object should adhere to.
     * By default, `<root>` becomes the `<root>._synonyms` with an automatic application of the `#[t]` [[attribute|Attributes#t-trailing-positional]].
         * An example is `john._synonyms` defaulting to `john#[t]`
     * `<root>._synonyms` *can* hold individual conditions per line-break and run separate functions on demand.
