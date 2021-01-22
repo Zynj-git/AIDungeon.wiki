@@ -10,6 +10,7 @@
 ***
 ### [[Objects]]
 * **[[Basic Object Creation|Objects#basic-object-creation]]**
+* **[[Whitelist]]**
 * **[[JSON-line|Objects#JSON-line]]**
 
 ***
