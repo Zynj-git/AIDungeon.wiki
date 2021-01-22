@@ -1,6 +1,12 @@
 # Objects
 Objects are constructed and managed from [entries](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries).<br>
+Objects are recognizable by their dot-separated `keys` path in the World Information interface.<br>
 Objects provide a flexible and dynamic framework for displaying information to the AI on-demand and by fine-tuned [[condition(s)|Conditions]].<br>
+An Object's condition(s) and functionalities are determined from within its self-contained `<root>._synonyms` path.
+* Objects execute their [[attribute|Attributes]] functions if the condition(s) within `<root>._synonyms` qualifies.
+* By default, `<root>._synonyms` consists of `<root>#[t]` to execute the [[trailing positional|Attributes#t-trailing-positional]] attribute when `<root>` is mentioned. 
+* Properties and values of an Object are only displayed if permission from the [[whitelist|Whitelist]] or [[contextual synonyms|Synonyms]] conditions is obtained.
+
 Objects consist of three core components:<br>
 <details><summary>Info Dump</summary>
     
