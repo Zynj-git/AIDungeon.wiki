@@ -1,10 +1,13 @@
 # Objects
 Objects are constructed and managed from [entries](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries).<br>
 Objects provide a flexible and dynamic framework for displaying information to the AI on-demand and by fine-tuned conditions.<br>
-Objects consist of three core components:
+Objects consist of three core components:<br>
+<details><summary>Info Dump</summary>
+    
 *   **\<root\>** - is the identifier and access point of the Object.
     * `<root>` *can* be arbitrarily named as the script is agnostic to its existence.
     * e.g `john` in `john.character` is the `<root>` of the Object.
+
 *   **\<paths\>** - is any of the child Object(s) in the paths of `<root>`.
     *   e.g `character` in `john.character` is a path of `john`.
     *   `<paths>` holds the values to present when qualified.
@@ -12,12 +15,16 @@ Objects consist of three core components:
     *   `<paths>` are displayed to the AI simultaneously as its values.
         * Label your `<paths>` with an identifier to the value it holds.
         * e.g `john.character` hints that it contains a character, `John`
+
 *   **_synonyms** - is an internal path that holds the conditions the Object should adhere to.
     * By default, `<root>` becomes the `<root>._synonyms` with an automatic application of the `#[t]` [[attribute|Attributes#t-trailing-positional]].
         * An example is `john._synonyms` defaulting to `john#[t]`
     * `<root>._synonyms` *can* hold individual conditions per line-break and run separate functions on demand.
         * The lowest positioned line is the one executed if qualified.
-    
+
+</details>
+
+***
 
 ## Basic Object Creation
 There are three methods of Object creation to facilitate various workflows.
@@ -73,3 +80,5 @@ There are three methods of Object creation to facilitate various workflows.
 * As Objects are handled via `worldEntries`, importing `.JSON` files into AI Dungeon is an option.
 * Create and fill in the [mandatory](https://wiki.aidiscord.cc/wiki/Scripting#World_Entries) `keys`, `entry`, and optional `isNotHidden` and `id` fields.
 * Use the formats described in [[World Information Interface|Objects#world-information-interface]] for the file's `keys` and `entry` fields.
+
+***
