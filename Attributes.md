@@ -1,15 +1,33 @@
 # Attributes
-Attributes are positioned in bracket-encapsulation after a `#` in the `keys` field of an entry in the World Information interface.
-* All of the attributes can be utilized in combination with each other.
-* Keyword conditions are handled via [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression).
-    * Familiarity is recommended, but not strictly necessary.
-    * Treat `|` as an `OR` statement and `,` as an `AND` statement.
-        * You can escape `,` with `\` (`\,`) to prevent the creation of an `AND` condition.
+Attributes control what functionalities are applied when processing the contents of the entry.<br>
+Attributes are positioned within bracket-encapsulation after a hash symbol in the `keys` field of entries.<br>
+Attributes become executed if the preceding condition(s) of its line qualify.
+* Conditions are handled via [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression) and refers to the expression(s) preceding attributes.
+    <details><summary>Basics and Important Information</summary>
+    <br>
+
+    | symbol 	| logical operator 	| use case                                                                                               	| RegEx                                     	|
+    |--------	|------------------	|--------------------------------------------------------------------------------------------------------	|-------------------------------------------	|
+    | `,`    	| `AND`            	| Create conditions that active if `EVERY`/`AND`/`ALL` of the `,` separated **expressions** match.       	|                                           	|
+    | `\|`   	| `OR`             	| Create conditions that active if `EITHER`/`OR`/`ANY` of the `\|` separated phrases or sub-expressions. 	| [RegEx](https://regex101.com/r/augvyZ/1/) 	|
+
+    * **Notice!** Comma (`,`) is a custom implementation that can be escaped with `\` (`\,`) to prevent the creation of an `AND` condition.
+</details>
+
+<details><summary>Notes</summary>
+<br>
+
+* The `<root>._synonyms` path of [[Objects]] also accept attributes in the same manner as the `keys` field.
 * Some attributes accept a value assignment via `=` to further configure the behavior.
     * Examples: `[d=1]`, `[rt=5]`, `[am=3p=3rt]`
 
+</details>
+
+
+
 ***
 ## List of Attributes
+This list of attributes details and provides examples of the functionalities applied when the specific attribute is executed.<br>
 ### [**d**] Descriptor
     
 * Descriptor attribute.
@@ -82,17 +100,18 @@ Attributes are positioned in bracket-encapsulation after a `#` in the `keys` fie
 * Random selection attribute.
 * Randomly selects between contesting entries that share the same conditions.
     
-<details><summary>Click for Examples</summary>
+    <details><summary>Click for Examples</summary>
+    <br>
 
-```
-KEYS                        | ENTRY
-(you).*(punch|hit|jab)#[rt] | > You fail miserably.
-(you).*(punch|hit|jab)#[rt] | > You masterfully land a blow.
-(you).*(punch|hit|jab)#[rd] | pitifully
+    | keys                          	| entry                                                                  	| result                                                                                                                            	| RegEx 	|
+    |-------------------------------	|------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------------	|-------	|
+    | `(you).*(punch\|hit\|jab)#[rt]` 	| > You fail miserably.                                                  	| **33%** Chance to pull `> You fail miserably.` into context as a trailing entry.                                                  	|       	|
+    | `(you).*(punch\|hit\|jab)#[rt]` 	| > You masterfully land a blow.                                         	| **33%** Chance to pull `> you masterfully land a blow.` into context as a trailing entry.                                         	|       	|
+    | `(you).*(punch\|hit\|jab)#[rd] `	| pitifully                                                              	| **33%** Chance to pull `pitifully` into context as a descriptor of `punch`, `hit`, or `jab`.                                      	|       	|
+    | `(you).*(shoot\|fire)#[rt] `    	| > You effortlessly hit your target. 	                                    | **100%** Chance to pull `> You effortlessly hit your target.` into context as a trailing entry. 	|       	|
 
-(you).*(shoot|fire)#[rt]    | > You effortlessly hit your target with your superior fire-arm skills.
-```
-* In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
-</details>
+    * In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
+    
+    </details>
 
 ***
