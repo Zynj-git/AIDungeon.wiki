@@ -1,7 +1,7 @@
 # Attributes
 Attributes control what functionalities are applied when processing the contents of the entry.<br>
 Attributes are positioned within bracket-encapsulation after a hash symbol in the `keys` field of entries.<br>
-Attributes become executed if the preceding condition(s) of its line qualify.
+Attributes become executed if the preceding [[conditions(s)|Conditions]] of its line qualify.
 
 <details><summary>Notes</summary>
 <br>
