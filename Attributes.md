@@ -2,7 +2,7 @@
 Attributes control what functionalities are applied when processing the contents of the entry.<br>
 Attributes are positioned within bracket-encapsulation after a hash symbol in the `keys` field of entries.<br>
 Attributes become executed if the preceding condition(s) of its line qualify.
-* Conditions are handled via [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression) and refers to the expression(s) preceding attributes.
+* Conditions are handled via [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression) and refers to the expression(s) preceding the hash of attributes.
     <details><summary>Basics and Important Information</summary>
     <br>
 
