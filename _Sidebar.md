@@ -13,6 +13,9 @@
 * **[[JSON-line|Objects#JSON-line]]**
 
 ***
+### [[Conditions]]
+
+***
 ### [[Commands]]
 * **[[List of Commands|Commands#list-of-commands]]**
     * [[/set|Commands#set]]
