@@ -1,5 +1,5 @@
 # Whitelist
-* `_whitelist` permits [[Objects|Object]] to display their properties in adherence to the whitelist's values.
+* `_whitelist` permits [[Objects]] to display their properties in adherence to the whitelist's values.
 * `_whitelist` properties are sorted and displayed in accordance with their order in the whitelist.
 * `_whitelist` accepts both comma-separated, dot-separated, and [[wildcarded|Wildcard]] values.
     <details><summary>Click for Examples</summary>
@@ -14,4 +14,4 @@
     * **Notice!** Only use a single `_whitelist` entry at a time!
     *   Comma-separated, dot-separated, and [[wildcarded|Wildcard]] values *can* be utilized simultaneously within the same entry.
     </details>
-* Properties of an [[Object]] remain invisible unless contained within the whitelist or a [[contextual synonym|Synonyms]]
+* Properties of an [[Object|Objects]] remain invisible unless contained within the whitelist or a [[contextual synonym|Synonyms]]
