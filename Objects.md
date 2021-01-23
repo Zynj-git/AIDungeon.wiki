@@ -39,7 +39,8 @@ Objects consist of three core components:<br>
 ***
 
 ## Basic Object Creation
-There are three methods of Object creation to facilitate various workflows.
+There are three methods of Object creation to facilitate various workflows.<br>
+For first time setups, ensure that the properties created are added to the **[[whitelist|Whitelist]]**!<br>
 
 ### World Information Interface
 
