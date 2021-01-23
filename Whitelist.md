@@ -1,6 +1,6 @@
 # Whitelist
-* `_whitelist` permits [[Objects]] to display their properties in adherence to the whitelist's values.
-* `_whitelist` properties are sorted and displayed in accordance with their order in the whitelist.
+* `_whitelist` permits [[Objects]] to display their properties in accordance with the whitelist's values.
+* `_whitelist` properties are sorted and displayed in adherence with their order in the whitelist.
 * `_whitelist` accepts both comma-separated, dot-separated, and [[wildcarded|Wildcard]] values.
     <details><summary>Click for Examples</summary>
     <br>
