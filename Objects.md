@@ -83,8 +83,8 @@ For first time setups, ensure that the properties created are added to the **[[w
 
 * Manipulation of Objects via the input field.
 * See the [[list of commands|Commands]].
-    * [[/set|Commands#set]] mimics the behavior of dot-separated paths.
-    * [[/from|Commands#from]] mimics the behavior of `!` prefixed entries.
+    * [[/set|Commands#set]] imitates the behavior of dot-separated paths.
+    * [[/from|Commands#from]] imitates the behavior of `!` prefixed entries.
 
 ***
 
