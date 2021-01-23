@@ -25,7 +25,7 @@ All commands are executed via the input field in either of the [input types](htt
 
 ***
 ### `/delete`
-* Deletes the entire Object supplied.
+* Deletes **dot-separated** entries that match the supplied arguments.
     
     **Usage**
     * `/delete <root>.<path>`
@@ -36,7 +36,7 @@ All commands are executed via the input field in either of the [input types](htt
 
 ***
 ### `/show`
-* Builds and displays the supplied [[Object|Objects]] path as entries in World Information.
+* Displays entries matching the supplied arguments in World Information.
     
     **Usage**
     * `/show <root>.<path>`
@@ -47,7 +47,7 @@ All commands are executed via the input field in either of the [input types](htt
 
 ***
 ### `/hide`
-* Consumes and hides the supplied [[Object|Objects]] path from the entries in World Information.
+* Hides entries matching the supplied arguments path in World Information.
 
     **Usage**
     * `/hide <root>.<path>`
@@ -74,13 +74,6 @@ All commands are executed via the input field in either of the [input types](htt
     * `/filter`
 
 ***
-### `/parity`
-* `/parity` toggles the parity mode to rebuild all Objects in World Information after consumption.
-   
-    **Usage**
-    * `/parity`
-
-***
 ### `/cross`
 * `/cross` toggles the cross-referencing of normal and [[attribute|Attributes]] assigned entries from the inserted [[JSON-lines|Objects#JSON-line]]
 
@@ -97,5 +90,3 @@ All commands are executed via the input field in either of the [input types](htt
     **Examples**
     * `/whitelist character`
     * `/whitelist traits`
-
-
