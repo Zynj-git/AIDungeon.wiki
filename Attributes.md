@@ -33,6 +33,26 @@ This list of attributes details and provides examples of the functionalities app
     | `John#[d=1]`                                         | (Your Party's Healer) | John (Your Party's Healer) casts his spells.                |                                          |
 
     </details>
+
+***
+### [**l**] Length
+
+* **Optional** length attribute.
+* Determines the length of `lines` or `history` the condition must qualify within.
+* * Use [[/mode|Commands#mode]] to swap between `lines` or `history` (Default)
+* Default length is `lines.length` with the optional value assignment incrementing the search from zero.
+
+    <details><summary>Click for Examples</summary>
+    <br>
+
+    | keys          	| entry      	| result                                                                                                                                                                	| RegEx 	|
+    |---------------	|------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------	|
+    | `(you)#[l=1t]`  	| You are... 	| Activates and runs the `[t]` attribute if `(you)` qualifies on the most-recent `lines`/`history`.                                                                     	|       	|
+    | `(you)#[l=20d]` 	| very...    	| Activates and runs the `[d]` attribute if `(you)` qualifies within the `20` most-recent `lines`/`history`.                                                            	|       	|
+    | `(you)#[lt]`    	| cool.      	| Non-assignment of the optional value is the same as omitting the attribute in its entirety - results in a search of `lines`/`history.join('\n').slice(info.maxChars)` 	|       	|
+
+    </details>
+
 ***
 ### [**p**] Positional
 
