@@ -2,7 +2,7 @@
 ### [[Attributes]]
 * **[[List of Attributes|Attributes#list-of-attributes]]**
     * **[d]** [[Descriptor|Attributes#d-descriptor]]
-    * **[l]** [[Lines|Attributes#l-length]]
+    * **[l]** [[Length|Attributes#l-length]]
     * **[p]** [[Positional|Attributes#p-positional]]
     * **[m]** [[Memory Positional|Attributes#m-memory-positional]]
     * **[t]** [[Trailing Positional|Attributes#t-trailing-positional]]
