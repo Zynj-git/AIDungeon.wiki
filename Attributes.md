@@ -39,7 +39,7 @@ This list of attributes details and provides examples of the functionalities app
 
 * **Optional** length attribute.
 * Determines the length of `lines` or `history` the condition must qualify within.
-* * Use [[/mode|Commands#mode]] to swap between `lines` or `history` (Default)
+* * Use [[/mode|Commands#mode]] to toggle between `lines` or `history` (Default)
 * Default length is `lines.length` with the optional value assignment incrementing the search from zero.
 
     <details><summary>Click for Examples</summary>
