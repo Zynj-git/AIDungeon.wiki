@@ -35,6 +35,19 @@ This list of attributes details and provides examples of the functionalities app
     </details>
 
 ***
+### [**f**] Filter Limiter
+
+* Filter limits the amount of entries whose group attributes share the same value with others.
+* The first function- attribute present within the brackets becomes the group attribute for the filter.
+* The optional value determines the amount of entries that are allowed from the group.
+
+***
+### [**i**] Ignore
+
+* Ignore disables the execution of attributes if its count is exhausted.
+* The optional value determines the amount of unique executions before it becomes ignored/disabled.
+
+***
 ### [**l**] Length
 
 * **Optional** length attribute.
@@ -124,3 +137,7 @@ This list of attributes details and provides examples of the functionalities app
     </details>
 
 ***
+### [**x**] Exclude
+
+* Excludes the entry from processing until the specified threshold of turns is met.
+* Exclusion is done if its optional assignment is less than the current `info.actionCount` value.
