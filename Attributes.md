@@ -120,16 +120,16 @@ This list of attributes details and provides examples of the functionalities app
 ### [**r**] Random Selector
 
 * Random selection attribute.
-* Randomly selects between contesting entries that share the same conditions.
+* Randomly selects between contesting entries that share the same optional value.
     
     <details><summary>Click for Examples</summary>
     <br>
 
     | keys                          	| entry                                                                  	| result                                                                                                                            	| RegEx 	|
     |-------------------------------	|------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------------	|-------	|
-    | `(you).*(punch\|hit\|jab)#[rt]` 	| > You fail miserably.                                                  	| **33%** Chance to pull `> You fail miserably.` into context as a trailing entry.                                                  	|       	|
-    | `(you).*(punch\|hit\|jab)#[rt]` 	| > You masterfully land a blow.                                         	| **33%** Chance to pull `> you masterfully land a blow.` into context as a trailing entry.                                         	|       	|
-    | `(you).*(punch\|hit\|jab)#[rd] `	| pitifully                                                              	| **33%** Chance to pull `pitifully` into context as a descriptor of `punch`, `hit`, or `jab`.                                      	|       	|
+    | `(you).*(punch\|hit\|jab)#[r=1t]` 	| > You fail miserably.                                                  	| **33%** Chance to pull `> You fail miserably.` into context as a trailing entry.                                                  	|       	|
+    | `(you).*(punch\|hit\|jab)#[r=1t]` 	| > You masterfully land a blow.                                         	| **33%** Chance to pull `> you masterfully land a blow.` into context as a trailing entry.                                         	|       	|
+    | `(you).*(punch\|hit\|jab)#[r=1d] `	| pitifully                                                              	| **33%** Chance to pull `pitifully` into context as a descriptor of `punch`, `hit`, or `jab`.                                      	|       	|
     | `(you).*(shoot\|fire)#[rt] `    	| > You effortlessly hit your target. 	                                    | **100%** Chance to pull `> You effortlessly hit your target.` into context as a trailing entry. 	|       	|
 
     * In the above examples, the three first entries have a `33%` chance of executing themselves while the fourth is uncontested and thus has a `100%` execution rate.
